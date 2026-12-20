@@ -252,3 +252,7 @@ address { font-style: normal; font-size: var(--text-base); line-height: 1.55; ma
   .tbl th, .tbl td { padding: 10px 6px; font-size: 14px; }
   .related a { font-size: 14px; }
 }
+
+/* Logo resmi */
+.brand-logo { display: block; height: 38px; width: auto; }
+@media (max-width: 720px) { .brand-logo { height: 30px; } }
