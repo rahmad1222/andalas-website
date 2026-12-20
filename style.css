@@ -288,3 +288,19 @@ address { font-style: normal; font-size: var(--text-base); line-height: 1.55; ma
 .gallery img { width: 100%; height: auto; display: block; border-radius: 8px; aspect-ratio: 1 / 1; object-fit: cover; }
 @media (min-width: 900px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
 .sejarah-tagline { font-size: 1.05rem; color: inherit; }
+
+/* Perbaikan header: latar gelap selalu terlihat, menu tampil di HP */
+.nav { background: rgba(22, 24, 26, 0.96); backdrop-filter: blur(8px); box-shadow: 0 1px 0 var(--line-dark); }
+@media (max-width: 1000px) {
+  .nav-inner { height: auto; flex-wrap: wrap; padding-block: 10px; row-gap: 8px; }
+  .nav nav { margin-left: 0; order: 3; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav nav::-webkit-scrollbar { display: none; }
+  .nav-links { display: flex; gap: 1.1rem; white-space: nowrap; padding-bottom: 2px; }
+  .nav .btn-sm { order: 2; margin-left: auto; }
+}
+/* Teks pembuka halaman terang: pastikan kontras */
+.page-hero { background: #F4F4F1; }
+.page-hero h1 { color: #151719; }
+.page-hero .lead { color: #3d4248; }
+.page-hero .kicker { color: #B3131B; }
+.page-hero .crumb, .page-hero .crumb a { color: #4a4f55; }
