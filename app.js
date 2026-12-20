@@ -50,8 +50,8 @@
   if (el) {
     const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Jakarta' }));
     const d = now.getDay(), m = now.getHours() * 60 + now.getMinutes();
-    const open = d !== 0 && m >= 510 && m < 1020;
-    el.textContent = open ? 'Sedang buka sekarang · tutup pukul 17.00 WIB' : 'Sedang tutup · buka Senin–Sabtu pukul 08.30 WIB';
+    const open = d !== 0 && m >= 540 && m < 1080;
+    el.textContent = open ? 'Sedang buka sekarang · tutup pukul 18.00 WIB' : 'Sedang tutup · buka Senin–Sabtu pukul 09.00 WIB';
     el.classList.add(open ? 'is-open' : 'is-closed');
     const rows = document.querySelectorAll('.hours tbody tr');
     const idx = d === 0 ? 6 : d - 1;
