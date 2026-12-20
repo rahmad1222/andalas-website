@@ -256,3 +256,15 @@ address { font-style: normal; font-size: var(--text-base); line-height: 1.55; ma
 /* Logo resmi */
 .brand-logo { display: block; height: 38px; width: auto; }
 @media (max-width: 720px) { .brand-logo { height: 30px; } }
+
+/* Bar aksi cepat (HP) */
+.mobile-bar { display: none; }
+.services h3 a { color: inherit; text-decoration: none; }
+.services h3 a:hover { text-decoration: underline; }
+@media (max-width: 720px) {
+  .mobile-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); background: #151719; }
+  .mobile-bar .btn { text-align: center; justify-content: center; }
+  .wa-float { display: none; }
+  body { padding-bottom: 76px; }
+  .hero-shade { background: linear-gradient(180deg, rgba(21,23,25,.35) 0%, rgba(21,23,25,.75) 100%); }
+}
